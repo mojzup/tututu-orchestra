@@ -37,7 +37,7 @@ h2 { font-weight: 400; color: #fff; font-size: 2.8rem; line-height: 1.2; margin-
 .bento .b-big { grid-column: span 2; grid-row: span 2; }
 
 /* Booking over a photo */
-.booking-band { min-height: 80vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 100px 20px; background: linear-gradient(rgba(0,77,77,.82), rgba(0,30,30,.9)), url('/images/tututu-masa-pirc-5.webp') center/cover no-repeat; }
+.booking-band { min-height: 80vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 100px 20px; position: relative; isolation: isolate; background: url('/images/tututu-masa-pirc-5.webp') center/cover no-repeat; }
 .booking-inner { max-width: 760px; }
 .booking-band h2 { font-size: 3.4rem; }
 .booking-band p:not(.label) { font-size: 1.3rem; line-height: 1.6; color: #dcefef; margin-bottom: 40px; }
@@ -59,3 +59,6 @@ h2 { font-weight: 400; color: #fff; font-size: 2.8rem; line-height: 1.2; margin-
   .block-tight { padding-top: 0; }
   .marquee span { font-size: 1.3rem; }
 }
+
+.booking-band::before { content: ''; position: absolute; inset: 0; z-index: -1; background: rgba(0,50,50,.72); }
+.booking-band::after { content: ''; position: absolute; inset: 0; z-index: -1; background: url('/images/tututu-siska-banner.webp') center/cover no-repeat; mix-blend-mode: screen; opacity: .22; filter: blur(3px) saturate(1.5); }

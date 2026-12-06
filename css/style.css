@@ -76,7 +76,8 @@ strong, b { font-weight: 500; }
 /* ===== Psychedelic / spacey layer ===== */
 .fireflies { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 900; opacity: 0; transition: opacity 3s ease; }
 .fireflies.on { opacity: 1; }
-.page-hero.vivid::before { background: rgba(0,0,0,.12); }
+.page-hero.vivid { height: 80vh; }
+.page-hero.vivid::before { background: transparent; }
 /* film grain over everything */
 body::after { content: ''; position: fixed; inset: -50%; pointer-events: none; z-index: 950; opacity: .07; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); animation: grain 1.2s steps(6) infinite; }
 @keyframes grain { 0%{transform:translate(0,0)} 20%{transform:translate(-3%,2%)} 40%{transform:translate(2%,-3%)} 60%{transform:translate(-2%,-1%)} 80%{transform:translate(3%,3%)} 100%{transform:translate(0,0)} }
@@ -93,3 +94,15 @@ img { transition: filter .6s ease, transform .6s ease; }
 /* buttons glow */
 .btn:hover { box-shadow: 0 0 24px rgba(219,166,58,.55), 0 0 60px rgba(255,120,60,.25); }
 @media (prefers-reduced-motion: reduce) { body::after, .hero h1, .page-hero h1 { animation: none; } }
+
+/* Photo-coloured sections + double exposure (inspired by Moits's overlay photos) */
+.sec-forest { background: #1d3226; }
+.sec-night { background: #1b2546; }
+.sec-forest + .sec, .sec-night + .sec, .sec + .sec-forest, .sec + .sec-night, .sec-forest + .sec-night { padding-top: 110px; }
+.sec-forest .text p, .sec-night .text p { color: #e3eadf; }
+.double { position: relative; isolation: isolate; overflow: hidden; }
+.double::after { content: ''; position: absolute; inset: 0; z-index: -1; background: url('/images/tututu-siska-banner.webp') center 30%/cover no-repeat; mix-blend-mode: screen; opacity: .16; filter: blur(3px) saturate(1.4); pointer-events: none; }
+.double-b::after { background-image: url('/images/tututu-nina-pernat-1.webp'); background-position: center; opacity: .14; filter: blur(4px) saturate(1.6) hue-rotate(40deg); }
+.page-hero.double::after { z-index: 0; opacity: .3; filter: blur(2px) saturate(1.5); }
+.page-hero.double h1 { z-index: 2; }
+@media (max-width: 768px) { .sec-forest + .sec, .sec-night + .sec, .sec + .sec-forest, .sec + .sec-night, .sec-forest + .sec-night { padding-top: 70px; } .page-hero.vivid { height: 60vh; } }
