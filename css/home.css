@@ -61,7 +61,6 @@ h2 { font-weight: 400; color: #fff; font-size: 2.8rem; line-height: 1.2; margin-
 }
 
 .booking-band::before { content: ''; position: absolute; inset: 0; z-index: -1; background: rgba(2,101,111,.8); }
-.booking-band::after { content: ''; position: absolute; inset: 0; z-index: -1; background: url('/images/tututu-siska-banner.webp') center/cover no-repeat; mix-blend-mode: screen; opacity: .22; filter: blur(3px) saturate(1.5); }
 
 /* Home title: white with a grey copy behind, shifted right (like the posters) */
 .hero h1 { color: #fff; animation: aura3d 7s ease-in-out infinite; }
