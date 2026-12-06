@@ -23,3 +23,52 @@ footer a { display: inline-flex; margin: 0 8px; }
 /* Secondary titles and buttons use Parisish; page titles keep Herald Square */
 h2, h3, .btn { font-family: 'Parisish', 'Roboto', sans-serif; font-weight: 400; }
 strong, b { font-weight: 500; }
+
+/* ===== Shared look (same as home): black, gold accents, photo headers, no gradients ===== */
+.label { font-size: .85rem; letter-spacing: .3em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 14px; font-weight: 400; }
+.btn { display: inline-block; font-size: 1.5rem; line-height: 1.2; letter-spacing: .04em; -webkit-text-stroke: .7px currentColor; color: #111; background: var(--gold); border: 2px solid var(--gold); padding: 12px 30px; border-radius: 40px; transition: background-color .3s, color .3s; text-decoration: none; }
+.btn:hover { background: transparent; color: var(--gold-light); }
+.btn-ghost { background: transparent; color: var(--gold-light); }
+.btn-ghost:hover { background: var(--gold); color: #111; }
+.page-hero { position: relative; height: 60vh; min-height: 400px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 120px 20px 40px; background-position: center; background-size: cover; background-repeat: no-repeat; }
+.page-hero::before { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,.5); }
+.page-hero h1 { position: relative; font-family: 'Herald Square', serif; font-weight: 400; text-transform: uppercase; letter-spacing: .08em; font-size: 4.2rem; line-height: 1.1; color: var(--gold); text-shadow: 2px 2px 4px rgba(0,0,0,.7); }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+.narrow { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+.sec { padding: 110px 0; }
+.sec + .sec { padding-top: 0; }
+.sec-head { text-align: center; margin-bottom: 50px; }
+.sec-head h2 { font-size: 2.8rem; line-height: 1.2; color: #fff; letter-spacing: .02em; }
+.sec-yellow { background: var(--gold); }
+.sec-yellow + .sec, .sec + .sec-yellow { padding-top: 110px; }
+.sec-yellow .label { color: #111; }
+.sec-yellow h2 { color: #111; }
+.text p { font-size: 1.2rem; line-height: 1.8; color: #ccc; margin-bottom: 22px; }
+.text-center p { text-align: center; }
+.text-justify p { text-align: justify; hyphens: auto; }
+.lead { font-size: 1.45rem !important; color: #fff !important; }
+.quote-block { text-align: center; }
+.quote-block blockquote { font-family: 'Parisish', 'Roboto', sans-serif; font-size: 1.7rem; line-height: 1.8; letter-spacing: .03em; color: #fff; }
+.quote-block cite { display: block; margin-top: 24px; font-style: normal; color: var(--gold-light); letter-spacing: .1em; }
+/* Performances by year */
+.years { max-width: 820px; margin: 0 auto; }
+.year-row { display: grid; grid-template-columns: 120px 1fr; gap: 24px; padding: 26px 0; border-top: 1px solid rgba(0,0,0,.2); }
+.year-row:last-child { border-bottom: 1px solid rgba(0,0,0,.2); }
+.year-row h3 { font-size: 2.2rem; line-height: 1; color: #111; }
+.year-row p { font-size: 1.15rem; margin: 0 0 10px; color: #111; }
+.year-row p:last-child { margin-bottom: 0; }
+.venue { font-weight: 400; margin-right: 8px; }
+.place { color: #4a3800; }
+.note { display: block; font-size: .95rem; color: #4a3800; margin-top: 2px; }
+@media (max-width: 768px) {
+  .page-hero { height: 45vh; min-height: 320px; }
+  .page-hero h1 { font-size: 2.6rem; }
+  .wrap { padding: 0 20px; }
+  .sec { padding: 70px 0; }
+  .sec-yellow + .sec, .sec + .sec-yellow { padding-top: 70px; }
+  .sec-head h2 { font-size: 2.1rem; }
+  .text p { font-size: 1.05rem; }
+  .lead { font-size: 1.2rem !important; }
+  .quote-block blockquote { font-size: 1.3rem; }
+  .year-row { grid-template-columns: 1fr; gap: 8px; }
+}

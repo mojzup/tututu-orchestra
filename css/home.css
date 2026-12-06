@@ -2,7 +2,6 @@
 body { color: #eee; }
 .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
 .center { text-align: center; margin-top: 40px; }
-.label { font-size: .85rem; letter-spacing: .3em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 14px; font-weight: 400; }
 h2 { font-weight: 400; color: #fff; font-size: 2.8rem; line-height: 1.2; margin-bottom: 24px; letter-spacing: .02em; }
 
 /* Hero */
@@ -43,9 +42,6 @@ h2 { font-weight: 400; color: #fff; font-size: 2.8rem; line-height: 1.2; margin-
 .booking-band h2 { font-size: 3.4rem; }
 .booking-band p:not(.label) { font-size: 1.3rem; line-height: 1.6; color: #dcefef; margin-bottom: 40px; }
 
-/* One button style everywhere */
-.btn { display: inline-block; font-size: 1.5rem; line-height: 1.2; letter-spacing: .04em; -webkit-text-stroke: .7px currentColor; color: #111; background: var(--gold); border: 2px solid var(--gold); padding: 12px 30px; border-radius: 40px; transition: background-color .3s, color .3s; }
-.btn:hover { background: transparent; color: var(--gold-light); }
 
 @media (max-width: 900px) {
   .split { grid-template-columns: 1fr; min-height: 0; }
