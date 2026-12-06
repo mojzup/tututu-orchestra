@@ -40,11 +40,11 @@ body { color: var(--text-light); }
 
 /* Buttons */
 .buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-.btn { display: inline-block; font-size: 1.15rem; font-weight: 400; letter-spacing: .05em; color: var(--bg); background: var(--gold); border: 2px solid var(--gold); padding: 10px 22px; border-radius: 6px; transition: background-color .3s, color .3s; }
+.btn { display: inline-block; font-size: 1.5rem; line-height: 1.2; font-weight: 400; letter-spacing: .04em; -webkit-text-stroke: .7px currentColor; color: var(--bg); background: var(--gold); border: 2px solid var(--gold); padding: 10px 22px; border-radius: 6px; transition: background-color .3s, color .3s; }
 .btn:hover { background: transparent; color: var(--gold); }
 .section-yellow .btn { background: #111; border-color: #111; color: var(--gold); }
 .section-yellow .btn:hover { background: transparent; color: #111; }
-.btn-big { font-size: 1.3rem; padding: 16px 36px; }
+.btn-big { font-size: 1.8rem; padding: 14px 36px; }
 
 @media (max-width: 768px) {
   .hero { padding: 140px 20px 60px; }

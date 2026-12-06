@@ -1,7 +1,7 @@
 header { position: fixed; z-index: 10000; }
 .hero { height: 80vh; background: url('/images/tututu-siska-banner.webp') center/cover no-repeat; }
 .about-section { background: var(--red); color: #f3dede; padding: 80px 40px; width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; min-height: 400px; }
-.about-section h1 { margin-bottom: 40px; font-weight: 400; font-size: 3rem; color: #fff; width: 100%; max-width: 900px; font-family: 'Herald Square', serif; }
+.about-section h1 { margin-bottom: 40px; font-weight: 400; font-size: 3rem; color: #fff; width: 100%; max-width: 900px; font-family: 'Herald Square', serif; text-transform: uppercase; letter-spacing: .05em; }
 .about-section h2.section-title { margin-bottom: 40px; font-size: 2.6rem; color: #fcd34d; }
 .about-dark { background: var(--black); }
 .about-section p { max-width: 900px; color: #f3dede; line-height: 1.7; font-weight: 300; font-size: 1.15rem; margin-bottom: 20px; }
@@ -29,7 +29,7 @@ header { position: fixed; z-index: 10000; }
 
 /* Review quote, styled like the EPK */
 .quote { max-width: 860px; text-align: center; }
-.quote blockquote { font-family: 'Parisish', 'Roboto', sans-serif; font-size: 1.6rem; line-height: 1.8; letter-spacing: .03em; color: #fff; }
+.quote blockquote { font-style: italic; font-family: 'Parisish', 'Roboto', sans-serif; font-size: 1.6rem; line-height: 1.8; letter-spacing: .03em; color: #fff; }
 .quote cite { display: block; margin-top: 18px; font-style: normal; color: #fcd34d; text-align: right; }
 .sun { width: 54px; height: 54px; margin: 0 auto 30px; display: block; }
 @media (max-width: 768px) { .quote blockquote { font-size: 1.25rem; } }
