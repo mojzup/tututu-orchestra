@@ -1,8 +1,9 @@
 <header>
   <nav>
-    <a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
     <a href="/about/"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
-    <a href="/gallery/"{% if page.url == '/gallery/' %} aria-current="page"{% endif %}>Gallery</a>
-    <a href="/press/"{% if page.url == '/press/' %} aria-current="page"{% endif %}>Press &amp; Booking</a>
+    <a href="/media/"{% if page.url == '/media/' %} aria-current="page"{% endif %}>Media</a>
+    <a href="/" class="nav-logo" aria-label="Tututu Orchestra, home"><img src="/images/logo-nav.webp" alt="Tututu Orchestra" width="64" height="64" /></a>
+    <a href="/shop/"{% if page.url == '/shop/' %} aria-current="page"{% endif %}>Shop</a>
+    <a href="/press/"{% if page.url == '/press/' %} aria-current="page"{% endif %}>Press</a>
   </nav>
 </header>
