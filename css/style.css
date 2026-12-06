@@ -74,7 +74,9 @@ strong, b { font-weight: 500; }
 }
 
 /* ===== Psychedelic / spacey layer ===== */
-.fireflies { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 900; }
+.fireflies { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 900; opacity: 0; transition: opacity 3s ease; }
+.fireflies.on { opacity: 1; }
+.page-hero.vivid::before { background: rgba(0,0,0,.12); }
 /* film grain over everything */
 body::after { content: ''; position: fixed; inset: -50%; pointer-events: none; z-index: 950; opacity: .07; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); animation: grain 1.2s steps(6) infinite; }
 @keyframes grain { 0%{transform:translate(0,0)} 20%{transform:translate(-3%,2%)} 40%{transform:translate(2%,-3%)} 60%{transform:translate(-2%,-1%)} 80%{transform:translate(3%,3%)} 100%{transform:translate(0,0)} }
@@ -84,13 +86,10 @@ body::after { content: ''; position: fixed; inset: -50%; pointer-events: none; z
   0%, 100% { text-shadow: 0 0 12px rgba(252,211,77,.45), 0 0 40px rgba(255,120,60,.25), 2px 2px 4px rgba(0,0,0,.7); }
   50% { text-shadow: 0 0 18px rgba(252,211,77,.7), 0 0 70px rgba(120,255,220,.3), 2px 2px 4px rgba(0,0,0,.7); }
 }
-/* slow rotating sun behind page titles */
-.page-hero h1::before, .hero-inner::before { content: ''; position: absolute; left: 50%; top: 50%; width: 340px; height: 340px; margin: -170px 0 0 -170px; background: url('/images/sun.png') center/contain no-repeat; opacity: .28; z-index: -1; animation: spin 80s linear infinite; pointer-events: none; }
 .hero-inner, .page-hero h1 { position: relative; z-index: 1; }
-@keyframes spin { to { transform: rotate(360deg); } }
 /* photos shimmer on hover */
 img { transition: filter .6s ease, transform .6s ease; }
 .gallery-item:hover img, .bento img:hover, .split-img img:hover, .contact-card img:hover { filter: saturate(1.5) hue-rotate(-25deg) contrast(1.05); }
 /* buttons glow */
 .btn:hover { box-shadow: 0 0 24px rgba(252,211,77,.55), 0 0 60px rgba(255,120,60,.25); }
-@media (prefers-reduced-motion: reduce) { body::after, .hero h1, .page-hero h1, .page-hero h1::before, .hero-inner::before { animation: none; } }
+@media (prefers-reduced-motion: reduce) { body::after, .hero h1, .page-hero h1 { animation: none; } }
