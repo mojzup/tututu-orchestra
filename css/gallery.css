@@ -8,9 +8,9 @@ h1 { font-family: 'Herald Square', serif; font-weight: 400; text-transform: uppe
 .gallery-item.big { grid-column: span 2; grid-row: span 2; }
 @media (max-width: 700px) { .gallery { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); grid-auto-rows: 150px; padding: 0 20px 40px; } }
 
-.media-videos { max-width: 1000px; margin: 0 auto 70px; padding: 0 20px; display: grid; gap: 24px; }
-.media-videos h2, .media-heading { color: #fcd34d; font-size: 1.8rem; text-align: center; }
-.media-heading { margin-bottom: 30px; }
-.video { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; overflow: hidden; }
+.media-videos { padding: 0 40px; margin-bottom: 90px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+.media-heading { color: #fcd34d; font-size: 3rem; text-align: center; letter-spacing: .04em; margin: 0 auto 36px; padding: 0 20px 12px; max-width: 420px; border-bottom: 1px solid rgba(252,211,77,.5); }
+@media (max-width: 700px) { .media-videos { grid-template-columns: 1fr; padding: 0 20px; } .media-heading { font-size: 2.3rem; } }
+.video { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; box-shadow: 0 8px 15px rgba(0,0,0,.7); overflow: hidden; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .coming-soon { font-family: 'Parisish', 'Roboto', sans-serif; text-align: center; font-size: 2.6rem; color: #fff; margin: 40px 0 100px; padding: 0 20px; }
