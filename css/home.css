@@ -44,7 +44,6 @@ body { color: var(--text-light); }
 .btn:hover { background: transparent; color: var(--gold); }
 .section-yellow .btn { background: #111; border-color: #111; color: var(--gold); }
 .section-yellow .btn:hover { background: transparent; color: #111; }
-.btn-big { font-size: 1.8rem; padding: 14px 36px; }
 
 @media (max-width: 768px) {
   .hero { padding: 140px 20px 60px; }
