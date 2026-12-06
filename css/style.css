@@ -1,6 +1,6 @@
 /* Shared by all pages: reset, base, menu, footer. Page-specific styles are in css/<page>.css */
 @font-face { font-family: 'Herald Square'; src: url('/fonts/herald-square.squarenf.otf') format('opentype'); font-weight: normal; font-style: normal; }
-@font-face { font-family: 'Parisish'; src: url('/fonts/parisish.woff2') format('woff2'), url('/fonts/parisish.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Parisish'; src: url('/fonts/parisish.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
 :root { --gold: #d8a200; --gold-light: #fcd34d; --red: #7d1a1a; --black: #111; }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body, html { font-family: 'Roboto', sans-serif; font-weight: 300; background: #111; color: #fff; scroll-behavior: smooth; min-height: 100vh; }
