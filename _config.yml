@@ -1,2 +1,4 @@
 title: Tututu Orchestra
 url: https://tututuorchestra.com
+plugins:
+  - jekyll-sitemap
