@@ -1,17 +1,17 @@
 /* Shared by all pages: reset, base, menu, footer. Page-specific styles are in css/<page>.css */
 @font-face { font-family: 'Herald Square'; src: url('/fonts/herald-square.squarenf.otf') format('opentype'); font-weight: normal; font-style: normal; }
 @font-face { font-family: 'Parisish'; src: url('/fonts/parisish.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
-:root { --gold: #d8a200; --gold-light: #fcd34d; --red: #7d1a1a; --aqua: #004d4d; --black: #111; }
+:root { --gold: #c48a00; --gold-light: #dba63a; --red: #7d1a1a; --aqua: #004d4d; --black: #111; }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body, html { font-family: 'Roboto', sans-serif; font-weight: 300; background: #111; color: #fff; scroll-behavior: smooth; min-height: 100vh; }
-a { color: #fcd34d; text-decoration: none; transition: color .3s; }
-a:focus-visible { outline: 2px solid #fcd34d; outline-offset: 3px; }
+a { color: #dba63a; text-decoration: none; transition: color .3s; }
+a:focus-visible { outline: 2px solid #dba63a; outline-offset: 3px; }
 header { position: absolute; top: 0; left: 0; width: 100%; z-index: 1000; padding: 20px 0; }
 nav { max-width: 1000px; margin: 0 auto; display: flex; justify-content: center; align-items: center; gap: 40px; flex-wrap: wrap; padding: 0 20px; }
 nav a { color: #fff; font-size: 1.1rem; letter-spacing: 2px; text-transform: uppercase; }
 nav .nav-logo { display: flex; margin: 0 10px; }
 nav .nav-logo img { width: 64px; height: 64px; display: block; }
-nav a:hover, nav a[aria-current] { color: #fcd34d; }
+nav a:hover, nav a[aria-current] { color: #dba63a; }
 body { display: flex; flex-direction: column; }
 body > * { width: 100%; flex-shrink: 0; }
 footer { margin-top: auto; background: #222; text-align: center; padding: 20px; }
@@ -83,13 +83,13 @@ body::after { content: ''; position: fixed; inset: -50%; pointer-events: none; z
 /* glowing, breathing titles */
 .hero h1, .page-hero h1 { animation: aura 7s ease-in-out infinite; }
 @keyframes aura {
-  0%, 100% { text-shadow: 0 0 12px rgba(252,211,77,.45), 0 0 40px rgba(255,120,60,.25), 2px 2px 4px rgba(0,0,0,.7); }
-  50% { text-shadow: 0 0 18px rgba(252,211,77,.7), 0 0 70px rgba(120,255,220,.3), 2px 2px 4px rgba(0,0,0,.7); }
+  0%, 100% { text-shadow: 0 0 12px rgba(219,166,58,.45), 0 0 40px rgba(255,120,60,.25), 2px 2px 4px rgba(0,0,0,.7); }
+  50% { text-shadow: 0 0 18px rgba(219,166,58,.7), 0 0 70px rgba(120,255,220,.3), 2px 2px 4px rgba(0,0,0,.7); }
 }
 .hero-inner, .page-hero h1 { position: relative; z-index: 1; }
 /* photos shimmer on hover */
 img { transition: filter .6s ease, transform .6s ease; }
 .gallery-item:hover img, .bento img:hover, .split-img img:hover, .contact-card img:hover { filter: saturate(1.5) hue-rotate(-25deg) contrast(1.05); }
 /* buttons glow */
-.btn:hover { box-shadow: 0 0 24px rgba(252,211,77,.55), 0 0 60px rgba(255,120,60,.25); }
+.btn:hover { box-shadow: 0 0 24px rgba(219,166,58,.55), 0 0 60px rgba(255,120,60,.25); }
 @media (prefers-reduced-motion: reduce) { body::after, .hero h1, .page-hero h1 { animation: none; } }

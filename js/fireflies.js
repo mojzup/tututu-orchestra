@@ -11,7 +11,7 @@
   size(); window.addEventListener('resize', size);
 
   var small = W < 700, flies = [], suns = [], i;
-  var colours = ['252,211,77', '255,236,160', '255,170,90', '180,255,230'];
+  var colours = ['219,166,58', '255,236,160', '255,170,90', '180,255,230'];
   function sideX() { var m = W * (small ? .12 : .16); return Math.random() < .5 ? Math.random() * m : W - Math.random() * m; }
   for (i = 0; i < (small ? 5 : 12); i++) flies.push({
     x: sideX(), y: Math.random() * H, r: .7 + Math.random() * 1.3,

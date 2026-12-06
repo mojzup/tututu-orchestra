@@ -11,9 +11,9 @@ h2 { font-weight: 400; color: #fff; font-size: 2.8rem; line-height: 1.2; margin-
 .subtitle { font-size: 1.6rem; line-height: 1.4; color: #fff; }
 
 /* Scrolling venues */
-.marquee { overflow: hidden; border-top: 1px solid rgba(252,211,77,.35); border-bottom: 1px solid rgba(252,211,77,.35); padding: 18px 0; }
+.marquee { overflow: hidden; background: var(--gold); padding: 18px 0; }
 .marquee-track { display: flex; width: max-content; animation: scroll 40s linear infinite; }
-.marquee span { font-family: 'Parisish', 'Roboto', sans-serif; font-size: 1.6rem; color: var(--gold-light); white-space: nowrap; padding: 0 32px; }
+.marquee span { font-family: 'Parisish', 'Roboto', sans-serif; font-size: 1.6rem; color: #111; -webkit-text-stroke: .4px #111; white-space: nowrap; padding: 0 32px; }
 .marquee span::after { content: '✺'; margin-left: 64px; font-size: 1rem; vertical-align: middle; }
 @keyframes scroll { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
