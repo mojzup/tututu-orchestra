@@ -1,5 +1,5 @@
 /* Press: shared styles in style.css, plus these */
-.contact-card { display: grid; grid-template-columns: 1fr 1fr; background: #1a1a1a; border-radius: 20px; overflow: hidden; }
+.contact-card { display: grid; grid-template-columns: 1fr 1fr; background: #242322; border-radius: 20px; overflow: hidden; }
 .contact-card img { width: 100%; height: 100%; min-height: 420px; object-fit: cover; display: block; }
 .contact-body { padding: 60px 8%; display: flex; flex-direction: column; justify-content: center; }
 .contact-body h2 { font-size: 2.8rem; color: #fff; margin-bottom: 26px; }
@@ -18,7 +18,7 @@
 .formats li:last-child { border-bottom: 1px solid #2a2a2a; }
 .formats strong { display: block; color: var(--gold-light); font-weight: 400; letter-spacing: .1em; text-transform: uppercase; font-size: .9rem; margin-bottom: 4px; }
 .downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-.downloads a { display: block; padding: 26px 24px; background: #1a1a1a; border-radius: 16px; color: #fff; font-size: 1.15rem; transition: background-color .3s, color .3s; }
+.downloads a { display: block; padding: 26px 24px; background: #242322; border-radius: 16px; color: #fff; font-size: 1.15rem; transition: background-color .3s, color .3s; }
 .downloads a:hover { background: var(--gold); color: #111; }
 .downloads a:hover small { color: #111; }
 .downloads small { display: block; color: #999; margin-top: 6px; font-size: .9rem; }

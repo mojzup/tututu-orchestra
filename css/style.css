@@ -1,9 +1,9 @@
 /* Shared by all pages: reset, base, menu, footer. Page-specific styles are in css/<page>.css */
 @font-face { font-family: 'Herald Square'; src: url('/fonts/herald-square.squarenf.otf') format('opentype'); font-weight: normal; font-style: normal; }
 @font-face { font-family: 'Parisish'; src: url('/fonts/parisish.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
-:root { --gold: #c48a00; --gold-light: #dba63a; --red: #7d1a1a; --aqua: #004d4d; --black: #111; }
+:root { --gold: #c48a00; --gold-light: #dba63a; --red: #e4501c; --aqua: #02656f; --black: #1a1919; --cream: #ddd8c9; }
 * { margin: 0; padding: 0; box-sizing: border-box; }
-body, html { font-family: 'Roboto', sans-serif; font-weight: 300; background: #111; color: #fff; scroll-behavior: smooth; min-height: 100vh; }
+body, html { font-family: 'Roboto', sans-serif; font-weight: 300; background: var(--black); color: #fff; scroll-behavior: smooth; min-height: 100vh; }
 a { color: #dba63a; text-decoration: none; transition: color .3s; }
 a:focus-visible { outline: 2px solid #dba63a; outline-offset: 3px; }
 header { position: absolute; top: 0; left: 0; width: 100%; z-index: 1000; padding: 20px 0; }
@@ -14,7 +14,7 @@ nav .nav-logo img { width: 64px; height: 64px; display: block; }
 nav a:hover, nav a[aria-current] { color: #dba63a; }
 body { display: flex; flex-direction: column; }
 body > * { width: 100%; flex-shrink: 0; }
-footer { margin-top: auto; background: #222; text-align: center; padding: 20px; }
+footer { margin-top: auto; background: #121212; text-align: center; padding: 20px; }
 footer p { color: #fff; margin-bottom: 8px; }
 footer a { display: inline-flex; margin: 0 8px; }
 .icon { width: 20px; height: 20px; fill: currentColor; flex-shrink: 0; }
@@ -25,7 +25,7 @@ h2, h3, .btn { font-family: 'Parisish', 'Roboto', sans-serif; font-weight: 400; 
 strong, b { font-weight: 500; }
 
 /* ===== Shared look (same as home): black, gold accents, photo headers, no gradients ===== */
-.label { font-size: .85rem; letter-spacing: .3em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 14px; font-weight: 400; }
+.label { font-size: .85rem; letter-spacing: .3em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; font-weight: 400; }
 .btn { display: inline-block; font-size: 1.5rem; line-height: 1.2; letter-spacing: .04em; -webkit-text-stroke: .7px currentColor; color: #111; background: var(--gold); border: 2px solid var(--gold); padding: 12px 30px; border-radius: 40px; transition: background-color .3s, color .3s; text-decoration: none; }
 .btn:hover { background: transparent; color: var(--gold-light); }
 .btn-ghost { background: transparent; color: var(--gold-light); }
@@ -78,7 +78,7 @@ strong, b { font-weight: 500; }
 .fireflies.on { opacity: 1; }
 .page-hero.vivid::before { background: transparent; }
 /* film grain over everything */
-body::after { content: ''; position: fixed; inset: -50%; pointer-events: none; z-index: 950; opacity: .07; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); animation: grain 1.2s steps(6) infinite; }
+body::after { content: ''; position: fixed; inset: -50%; pointer-events: none; z-index: 950; opacity: .1; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
 @keyframes grain { 0%{transform:translate(0,0)} 20%{transform:translate(-3%,2%)} 40%{transform:translate(2%,-3%)} 60%{transform:translate(-2%,-1%)} 80%{transform:translate(3%,3%)} 100%{transform:translate(0,0)} }
 /* glowing, breathing titles */
 .hero h1, .page-hero h1 { animation: aura 7s ease-in-out infinite; }
