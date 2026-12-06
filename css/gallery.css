@@ -1,19 +1,14 @@
 /* Media + Shop: shared styles in style.css, plus these */
-.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); grid-auto-rows: 200px; grid-auto-flow: dense; gap: 15px; max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 210px; grid-auto-flow: dense; gap: 15px; max-width: 1200px; margin: 0 auto; padding: 0 40px; }
 .gallery-item { position: relative; overflow: hidden; border-radius: 12px; cursor: pointer; transition: transform .3s ease; }
 .gallery-item:hover { transform: scale(1.03); z-index: 2; }
 .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.gallery-item.wide { grid-column: span 2; }
-.gallery-item.tall { grid-row: span 2; }
-.gallery-item.big { grid-column: span 2; grid-row: span 2; }
-.gallery-item:last-child { grid-column: 1 / -1; }
 .media-videos { max-width: 1200px; margin: 0 auto; padding: 0 40px; display: grid; grid-template-columns: 1fr; gap: 70px; }
 .video { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; overflow: hidden; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 @media (max-width: 700px) {
   .gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 150px; padding: 0 20px; }
-  .gallery-item.big { grid-column: span 2; }
-  .media-videos { padding: 0 20px; gap: 40px; }
+    .media-videos { padding: 0 20px; gap: 40px; }
 }
 
 /* Shop: artwork + text side by side */
@@ -22,3 +17,16 @@
 .shop-text h2 { font-size: 2.8rem; color: #fff; margin-bottom: 24px; }
 .shop-text p:not(.label) { font-size: 1.2rem; line-height: 1.8; color: #ccc; }
 @media (max-width: 900px) { .shop-split { grid-template-columns: 1fr; gap: 36px; padding: 70px 20px; } .shop-text { text-align: center; } }
+
+/* Repeating pattern of 11 photos fills 4 columns x 4 rows exactly:
+   big | small small / small small, then wide | wide, then 4 small.
+   Every second round the big photo moves to the right. */
+.gallery-item:nth-child(22n+1) { grid-column: 1 / span 2; grid-row: span 2; }
+.gallery-item:nth-child(22n+12) { grid-column: 3 / span 2; grid-row: span 2; }
+.gallery-item:nth-child(11n+6), .gallery-item:nth-child(11n+7) { grid-column: span 2; }
+/* Phones: 2 columns, every 5th photo big */
+@media (max-width: 700px) {
+  .gallery { gap: 10px; }
+  .gallery .gallery-item { grid-column: auto; grid-row: auto; }
+  .gallery .gallery-item:nth-child(5n+1) { grid-column: 1 / -1; grid-row: span 2; }
+}

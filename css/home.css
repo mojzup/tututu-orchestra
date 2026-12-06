@@ -65,7 +65,7 @@ h2 { font-weight: 400; color: #fff; font-size: 2.8rem; line-height: 1.2; margin-
 /* Home title: white with a grey copy behind, shifted right (like the posters) */
 .hero h1 { color: #fff; animation: aura3d 7s ease-in-out infinite; }
 @keyframes aura3d {
-  0%, 100% { text-shadow: .07em .035em 0 #8c8c8c, 0 0 14px rgba(197,139,0,.35), 0 0 40px rgba(255,120,60,.2); }
-  50% { text-shadow: .07em .035em 0 #8c8c8c, 0 0 20px rgba(197,139,0,.55), 0 0 70px rgba(120,255,220,.25); }
+  0%, 100% { text-shadow: .045em 0 0 #8c8c8c, 0 0 14px rgba(197,139,0,.35), 0 0 40px rgba(255,120,60,.2); }
+  50% { text-shadow: .045em 0 0 #8c8c8c, 0 0 20px rgba(197,139,0,.55), 0 0 70px rgba(120,255,220,.25); }
 }
-@media (prefers-reduced-motion: reduce) { .hero h1 { animation: none; text-shadow: .07em .035em 0 #8c8c8c; } }
+@media (prefers-reduced-motion: reduce) { .hero h1 { animation: none; text-shadow: .045em 0 0 #8c8c8c; } }
