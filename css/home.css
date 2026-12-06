@@ -32,6 +32,11 @@ body { color: var(--text-light); }
 .section-booking h2 { font-size: 3.4rem; line-height: 1.2; margin-bottom: 24px; }
 .booking-text { font-size: 1.4rem; line-height: 1.6; color: #dcefef; margin-bottom: 40px; }
 
+/* Section 5: follow on Instagram */
+.section-follow { padding: 80px 20px; }
+.section-follow h2 { font-size: 2.4rem; margin-bottom: 14px; }
+.follow-text { font-size: 1.2rem; color: var(--text-muted); margin-bottom: 30px; }
+
 /* Buttons */
 .buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 .btn { display: inline-block; font-size: 1.05rem; font-weight: 500; color: var(--bg); background: var(--gold); border: 2px solid var(--gold); padding: 10px 22px; border-radius: 6px; transition: background-color .3s, color .3s; }
