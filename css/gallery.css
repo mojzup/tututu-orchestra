@@ -18,15 +18,9 @@
 .shop-text p:not(.label) { font-size: 1.2rem; line-height: 1.8; color: #ccc; }
 @media (max-width: 900px) { .shop-split { grid-template-columns: 1fr; gap: 36px; padding: 70px 20px; } .shop-text { text-align: center; } }
 
-/* Repeating pattern of 11 photos fills 4 columns x 4 rows exactly:
-   big | small small / small small, then wide | wide, then 4 small.
-   Every second round the big photo moves to the right. */
-.gallery-item:nth-child(22n+1) { grid-column: 1 / span 2; grid-row: span 2; }
-.gallery-item:nth-child(22n+12) { grid-column: 3 / span 2; grid-row: span 2; }
-.gallery-item:nth-child(11n+6), .gallery-item:nth-child(11n+7) { grid-column: span 2; }
-/* Phones: 2 columns, every 5th photo big */
-@media (max-width: 700px) {
-  .gallery { gap: 10px; }
-  .gallery .gallery-item { grid-column: auto; grid-row: auto; }
-  .gallery .gallery-item:nth-child(5n+1) { grid-column: 1 / -1; grid-row: span 2; }
-}
+
+/* Sizes you choose per photo: add class wide, tall or big. Gaps are filled by js/gallery.js */
+.gallery-item.wide { grid-column: span 2; }
+.gallery-item.tall { grid-row: span 2; }
+.gallery-item.big { grid-column: span 2; grid-row: span 2; }
+@media (max-width: 700px) { .gallery { gap: 10px; } }
