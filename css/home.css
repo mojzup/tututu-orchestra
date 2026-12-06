@@ -1,58 +1,65 @@
-:root { --bg: #111; --text-light: #eee; --text-muted: #ccc; }
-body { color: var(--text-light); }
-.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+/* Home: black page, gold accents, photos do the colour */
+body { color: #eee; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+.center { text-align: center; margin-top: 40px; }
+.label { font-size: .85rem; letter-spacing: .3em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 14px; font-weight: 400; }
+h2 { font-weight: 400; color: #fff; font-size: 2.8rem; line-height: 1.2; margin-bottom: 24px; letter-spacing: .02em; }
 
-/* Section 1: title only, with hero image */
-.hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 140px 20px 80px; background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.55)), url('/images/tututu-can-demren-5.webp') center/cover no-repeat; }
+/* Hero */
+.hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 140px 20px 80px; background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4) 60%, #111), url('/images/tututu-can-demren-5.webp') center/cover no-repeat; }
 .hero-inner { max-width: 960px; }
 .hero h1 { font-family: 'Herald Square', serif; font-weight: 400; font-size: 5rem; line-height: 1.1; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); text-shadow: 2px 2px 4px rgba(0,0,0,.7); margin-bottom: 8px; }
 .subtitle { font-size: 1.6rem; line-height: 1.4; color: #fff; }
 
-/* Solid sections */
-.section { padding: 100px 20px; text-align: center; }
-.section-inner { max-width: 820px; margin: 0 auto; }
-.section-yellow { background: var(--gold); }
-.section-gold { background: var(--black); }
-.section h2 { font-weight: 400; color: #fff; }
+/* Scrolling venues */
+.marquee { overflow: hidden; border-top: 1px solid rgba(252,211,77,.35); border-bottom: 1px solid rgba(252,211,77,.35); padding: 18px 0; }
+.marquee-track { display: flex; width: max-content; animation: scroll 40s linear infinite; }
+.marquee span { font-family: 'Parisish', 'Roboto', sans-serif; font-size: 1.6rem; color: var(--gold-light); white-space: nowrap; padding: 0 32px; }
+.marquee span::after { content: '✺'; margin-left: 64px; font-size: 1rem; vertical-align: middle; }
+@keyframes scroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
 
-/* Section 2: about, wider and justified */
-.section-wide { min-height: 70vh; display: flex; align-items: center; justify-content: center; }
-.section-wide .section-inner { max-width: 1000px; }
-.about-text { font-size: 1.3rem; line-height: 1.8; font-weight: 300; color: #1a1300; text-align: justify; hyphens: auto; margin-bottom: 36px; }
+/* Photo + text */
+.split { display: grid; grid-template-columns: 1fr 1fr; min-height: 80vh; }
+.split-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.split-text { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 80px 8%; }
+.split-text p:not(.label) { font-size: 1.2rem; line-height: 1.8; color: #ccc; margin-bottom: 36px; max-width: 560px; }
+.split-reverse .split-img { order: 2; }
 
-/* Section 3: teaser, one row of text */
-.teaser-head { display: flex; align-items: baseline; justify-content: center; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 26px; }
-.teaser-head h2 { font-size: 2.2rem; margin: 0; }
-.caption { color: #bbb; font-size: 1rem; margin: 0; }
-.video { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; overflow: hidden; }
+/* Plain blocks */
+.block { padding: 110px 0; text-align: center; }
+.block-tight { padding-top: 0; }
+.video { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.8); }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.buttons-below { margin-top: 28px; }
 
-/* Section 4: booking, big */
-.section-booking { min-height: 70vh; display: flex; align-items: center; justify-content: center; background: var(--red); border-bottom: 3px solid var(--gold); }
-.section-booking h2 { font-size: 3.4rem; line-height: 1.2; margin-bottom: 24px; }
-.booking-text { font-size: 1.4rem; line-height: 1.6; color: #f3dede; margin-bottom: 40px; }
+/* Photo mosaic */
+.bento { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 220px; gap: 12px; }
+.bento img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; display: block; }
+.bento .b-big { grid-column: span 2; grid-row: span 2; }
 
-/* Section 5: follow on Instagram */
-.section-follow { padding: 80px 20px; }
-.section-follow h2 { font-size: 2.4rem; margin-bottom: 14px; }
-.follow-text { font-size: 1.2rem; color: var(--text-muted); margin-bottom: 30px; }
+/* Booking over a photo */
+.booking-band { min-height: 80vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 100px 20px; background: linear-gradient(rgba(0,77,77,.82), rgba(0,30,30,.9)), url('/images/tututu-masa-pirc-5.webp') center/cover no-repeat; }
+.booking-inner { max-width: 760px; }
+.booking-band h2 { font-size: 3.4rem; }
+.booking-band p:not(.label) { font-size: 1.3rem; line-height: 1.6; color: #dcefef; margin-bottom: 40px; }
 
-/* Buttons */
-.buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-.btn { display: inline-block; font-size: 1.5rem; line-height: 1.2; font-weight: 400; letter-spacing: .04em; -webkit-text-stroke: .7px currentColor; color: var(--bg); background: var(--gold); border: 2px solid var(--gold); padding: 10px 22px; border-radius: 6px; transition: background-color .3s, color .3s; }
-.btn:hover { background: transparent; color: var(--gold); }
-.section-yellow .btn { background: #111; border-color: #111; color: var(--gold); }
-.section-yellow .btn:hover { background: transparent; color: #111; }
+/* One button style everywhere */
+.btn { display: inline-block; font-size: 1.5rem; line-height: 1.2; letter-spacing: .04em; -webkit-text-stroke: .7px currentColor; color: #111; background: var(--gold); border: 2px solid var(--gold); padding: 12px 30px; border-radius: 40px; transition: background-color .3s, color .3s; }
+.btn:hover { background: transparent; color: var(--gold-light); }
 
+@media (max-width: 900px) {
+  .split { grid-template-columns: 1fr; min-height: 0; }
+  .split-img { height: 60vw; }
+  .split-reverse .split-img { order: 0; }
+  .split-text { padding: 60px 24px; }
+  .bento { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 160px; }
+}
 @media (max-width: 768px) {
-  .hero { padding: 140px 20px 60px; }
+  .container { padding: 0 20px; }
   .hero h1 { font-size: 2.8rem; }
   .subtitle { font-size: 1.25rem; }
-  .section { padding: 70px 20px; }
-  .about-text { font-size: 1.1rem; text-align: left; }
-  .teaser-head h2 { font-size: 1.7rem; }
-  .section-booking { min-height: 60vh; }
-  .section-booking h2 { font-size: 2.2rem; }
-  .booking-text { font-size: 1.15rem; }
+  h2, .booking-band h2 { font-size: 2.1rem; }
+  .block { padding: 70px 0; }
+  .block-tight { padding-top: 0; }
+  .marquee span { font-size: 1.3rem; }
 }

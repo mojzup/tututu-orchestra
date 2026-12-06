@@ -25,3 +25,6 @@ main a:hover { color: #fff; }
 
 .quote blockquote { font-family: 'Parisish', 'Roboto', sans-serif; font-size: 1.45rem; line-height: 1.8; letter-spacing: .03em; color: #fff; text-align: center; }
 .quote cite { display: block; margin-top: 14px; font-style: normal; color: #fcd34d; text-align: right; }
+
+/* About text as an even block */
+.about-block p { text-align: justify; hyphens: auto; }
