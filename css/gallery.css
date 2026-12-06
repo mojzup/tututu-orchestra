@@ -15,3 +15,10 @@
   .gallery-item.big { grid-column: span 2; }
   .media-videos { padding: 0 20px; gap: 40px; }
 }
+
+/* Shop: artwork + text side by side */
+.shop-split { display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: 60px; max-width: 1200px; margin: 0 auto; padding: 110px 40px; }
+.shop-art img { width: 100%; display: block; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.8); }
+.shop-text h2 { font-size: 2.8rem; color: #fff; margin-bottom: 24px; }
+.shop-text p:not(.label) { font-size: 1.2rem; line-height: 1.8; color: #ccc; }
+@media (max-width: 900px) { .shop-split { grid-template-columns: 1fr; gap: 36px; padding: 70px 20px; } .shop-text { text-align: center; } }
