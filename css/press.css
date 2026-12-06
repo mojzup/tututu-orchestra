@@ -29,3 +29,13 @@
   .contact-body h2 { font-size: 2.1rem; }
   .press-videos { grid-template-columns: 1fr; }
 }
+
+/* Press coverage */
+.coverage { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; align-items: start; }
+.cov-group { background: #242322; border-radius: 16px; padding: 28px 26px 18px; }
+.cov-group h3 { font-size: 1.8rem; color: #fff; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.cov-group h3 span { font-family: 'Roboto', sans-serif; font-size: .85rem; letter-spacing: .2em; color: var(--red); }
+.cov-group a { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid #333; color: #eee; text-decoration: none; transition: color .3s; }
+.cov-group a:hover { color: var(--gold-light); }
+.cov-group .outlet::after { content: ' ↗'; color: var(--gold); }
+.cov-group .kind { color: #999; font-size: .9rem; text-transform: uppercase; letter-spacing: .12em; white-space: nowrap; }

@@ -105,3 +105,5 @@ img { transition: filter .6s ease, transform .6s ease; }
 .page-hero.double::after { z-index: 0; opacity: .3; filter: blur(2px) saturate(1.5); }
 .page-hero.double h1 { z-index: 2; }
 @media (max-width: 768px) { .sec-forest + .sec, .sec-night + .sec, .sec + .sec-forest, .sec + .sec-night, .sec-forest + .sec-night { padding-top: 70px; } }
+.venue a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.venue a:hover { color: #fff; }
