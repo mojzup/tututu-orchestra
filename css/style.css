@@ -1,7 +1,9 @@
 /* Shared by all pages: reset, base, menu, footer. Page-specific styles are in css/<page>.css */
 @font-face { font-family: 'Herald Square'; src: url('/fonts/herald-square.squarenf.otf') format('opentype'); font-weight: normal; font-style: normal; }
+@font-face { font-family: 'Parisish'; src: url('/fonts/parisish.woff2') format('woff2'), url('/fonts/parisish.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+:root { --gold: #d8a200; --gold-light: #fcd34d; --red: #7d1a1a; --black: #111; }
 * { margin: 0; padding: 0; box-sizing: border-box; }
-body, html { font-family: 'Roboto', sans-serif; background: #111; color: #fff; scroll-behavior: smooth; min-height: 100vh; }
+body, html { font-family: 'Roboto', sans-serif; font-weight: 300; background: #111; color: #fff; scroll-behavior: smooth; min-height: 100vh; }
 a { color: #fcd34d; text-decoration: none; transition: color .3s; }
 a:focus-visible { outline: 2px solid #fcd34d; outline-offset: 3px; }
 header { position: absolute; top: 0; left: 0; width: 100%; z-index: 1000; padding: 20px 0; }
@@ -10,8 +12,12 @@ nav a { color: #fff; font-size: 1.1rem; letter-spacing: 2px; text-transform: upp
 nav .nav-logo { display: flex; margin: 0 10px; }
 nav .nav-logo img { width: 64px; height: 64px; display: block; }
 nav a:hover, nav a[aria-current] { color: #fcd34d; }
-footer { background: #222; text-align: center; padding: 20px; }
+footer { position: sticky; top: 100vh; background: #222; text-align: center; padding: 20px; }
 footer p { color: #fff; margin-bottom: 8px; }
 footer a { display: inline-flex; margin: 0 8px; }
 .icon { width: 20px; height: 20px; fill: currentColor; flex-shrink: 0; }
 @media (max-width: 768px) { nav { gap: 10px 22px; } nav a { font-size: .95rem; } nav .nav-logo { order: -1; flex-basis: 100%; justify-content: center; margin: 0; } nav .nav-logo img { width: 56px; height: 56px; } }
+
+/* Secondary titles and buttons use Parisish; page titles keep Herald Square */
+h2, h3, .btn { font-family: 'Parisish', 'Roboto', sans-serif; font-weight: 400; }
+strong, b { font-weight: 500; }
