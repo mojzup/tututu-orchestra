@@ -13,4 +13,4 @@ h1 { font-family: 'Herald Square', serif; font-weight: 400; text-transform: uppe
 .media-heading { margin-bottom: 30px; }
 .video { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; overflow: hidden; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.coming-soon { font-family: 'Parisish', 'Roboto', sans-serif; text-align: center; font-size: 2.6rem; color: #fff; margin: 40px 20px 100px; }
+.coming-soon { font-family: 'Parisish', 'Roboto', sans-serif; text-align: center; font-size: 2.6rem; color: #fff; margin: 40px 0 100px; padding: 0 20px; }

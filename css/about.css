@@ -28,7 +28,8 @@ header { position: fixed; z-index: 10000; }
 @media (max-width: 768px) { .hero { height: 60vh; } .about-section { padding: 40px 15px; } .story { margin-top: -140px; padding-top: 90px; } .about-section h1 { font-size: 2.2rem; } .about-section p { font-size: 1rem; } .year-row { grid-template-columns: 1fr; gap: 8px; } }
 
 /* Review quote, styled like the EPK */
-.quote { max-width: 860px; text-align: center; }
+.quote { text-align: center; }
+.quote blockquote, .quote cite { max-width: 860px; width: 100%; margin-left: auto; margin-right: auto; }
 .quote blockquote { font-family: 'Parisish', 'Roboto', sans-serif; font-size: 1.6rem; line-height: 1.8; letter-spacing: .03em; color: #fff; }
 .quote cite { display: block; margin-top: 18px; font-style: normal; color: #fcd34d; text-align: right; }
 .sun { width: 54px; height: 54px; margin: 0 auto 30px; display: block; }

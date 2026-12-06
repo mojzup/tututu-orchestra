@@ -12,7 +12,9 @@ nav a { color: #fff; font-size: 1.1rem; letter-spacing: 2px; text-transform: upp
 nav .nav-logo { display: flex; margin: 0 10px; }
 nav .nav-logo img { width: 64px; height: 64px; display: block; }
 nav a:hover, nav a[aria-current] { color: #fcd34d; }
-footer { position: sticky; top: 100vh; background: #222; text-align: center; padding: 20px; }
+body { display: flex; flex-direction: column; }
+body > * { width: 100%; flex-shrink: 0; }
+footer { margin-top: auto; background: #222; text-align: center; padding: 20px; }
 footer p { color: #fff; margin-bottom: 8px; }
 footer a { display: inline-flex; margin: 0 8px; }
 .icon { width: 20px; height: 20px; fill: currentColor; flex-shrink: 0; }
