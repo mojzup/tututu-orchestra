@@ -24,6 +24,3 @@
 .gallery-item.tall { grid-row: span 2; }
 .gallery-item.big { grid-column: span 2; grid-row: span 2; }
 @media (max-width: 700px) { .gallery { gap: 10px; } }
-/* Photos that must never be cut: shown whole, on black */
-.gallery-item.nocrop { background: #000; }
-.gallery-item.nocrop img { object-fit: contain; }
