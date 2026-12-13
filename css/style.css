@@ -148,4 +148,4 @@ img { transition: filter .6s ease, transform .6s ease; }
 .lb-next { right: 10px; top: 50%; transform: translateY(-50%); }
 @media (max-width: 700px) { .lightbox { padding: 60px 10px; } .lb-prev, .lb-next { top: auto; bottom: 10px; transform: none; } }
 /* coarse JEFF-style grain on gold backgrounds */
-.sec-yellow { background: url('/images/grain-gold.webp') repeat 0 0 / 200px 200px, var(--gold); }
+.sec-yellow { background: url('/images/grain-gold.webp?v=2') repeat 0 0 / 200px 200px, var(--gold); }
